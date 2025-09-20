@@ -1,0 +1,20 @@
+{
+  "name": "map2promt",
+  "version": "1.0.0",
+  "description": "Extract points and layers from Google My Maps with names and coordinates",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "axios": "^1.6.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^20.0.0",
+    "@types/xml2js": "^0.4.14",
+    "typescript": "^5.5.3"
+  }
+}
